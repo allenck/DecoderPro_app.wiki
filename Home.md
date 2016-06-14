@@ -1,6 +1,6 @@
 #Welcome to the DecoderPro_app wiki!
 
-The DecoderPro_app is a port of the JMRI Model Railroad program from the Java programming language to the Qt (C++) programming environment. Most JMRI functionality has been ported, However there are several exceptions:
+The DecoderPro_app is a port of the JMRI Model Railroad software from the Java programming language to the Qt (C++) programming environment. Most JMRI functionality has been ported, However there are several exceptions:
 * Only Digitrax/LocoNet hardware is supported.
 * Scripting and audio support is incomplete.
 * Virtual Sound Decoder support is not available. 
